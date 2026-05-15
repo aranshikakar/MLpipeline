@@ -9,12 +9,12 @@ MODEL_SAVE_DIR = os.path.join(BASE_DIR, "models")
 
 # Sample size for training (since 1.6M is large, we sample by default to make it run reasonably fast locally)
 # Set to None to use the full dataset
-SAMPLE_SIZE_PER_CLASS = 20
+SAMPLE_SIZE_PER_CLASS = 50000
 
 # Model hyperparameters
 RANDOM_STATE = 42
 TEST_SIZE = 0.2
-MAX_FEATURES = 2  # for TF-IDF
+MAX_FEATURES = 5000  # for TF-IDF
 
 # Ensure model directory exists
 os.makedirs(MODEL_SAVE_DIR, exist_ok=True)
